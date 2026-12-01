@@ -4,7 +4,6 @@
 
 from email.mime import message
 
-
 MENU_MIN = 0
 MENU_MAX = 5
 TYPE_CAMERA = 1
@@ -18,7 +17,7 @@ cameras = [
     ["C003", "Olympus TG-6 Tough", AVAILABLE, ""],
 ]
 laptops = [
-    ["L001", "Lenovo Yoga Pro 7", AVAILABLE, ""],
+    ["L001", "Lenovo Yoga Pro 7", AVAILABLE, ""]
     ["L002", "ASUS Vivobook", AVAILABLE, ""],
     ["L003", "HP Pavilion Plus 14", AVAILABLE, ""],
 ]
